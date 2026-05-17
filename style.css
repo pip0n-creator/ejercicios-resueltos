@@ -30,3 +30,24 @@ button:hover {
     color: #222;
     font-style: times new roman;
 }
+.ejercicio img,
+.ejercicio p,
+.ejercicio button {
+    display: block;
+    margin: 10px auto;
+}
+.imagen-con-boton img{
+    width: 100px;
+    height: 100px;
+    align-self: left;
+}
+.imagen-con-boton{
+    display: flex;
+    flex-direction: column;
+    align-items: left;
+    gap: 10px;
+}
+.imagen-con-boton button{
+    align-self: left;
+    width: 100px;
+}
